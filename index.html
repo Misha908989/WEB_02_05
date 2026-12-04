@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Сайт про базиліку Святого Миколая в Амстердамі, створений на Bootstrap">
+  <meta name="author" content="Захаревич Михайло Васильович">
+  <title>Базиліка Святого Миколая — Амстердам</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <style>
+    :root { --bordeaux: #4A1520; --beige: #F6EFE3; --gold: #C9A24B; }
+    body { font-family: Inter, Arial, sans-serif; }
+    .bg-bordeaux { background-color: var(--bordeaux); }
+    .bg-beige { background-color: var(--beige); }
+    .text-gold { color: var(--gold); }
+    .btn-gold { background-color: var(--gold); border-color: var(--gold); color: var(--bordeaux); font-weight: 600; }
+    .btn-gold:hover { background-color: #b8913f; border-color: #b8913f; color: var(--bordeaux); }
+    .hero { min-height: 80vh; background: linear-gradient(rgba(74, 21, 32, 0.78), rgba(74, 21, 32, 0.78)), url("https://pohcdn.com/sites/default/files/styles/paragraph__text_with_image___twi_image/public/2023-05/basilica-of-saint-nicholas.jpg") center / cover no-repeat; background-color: var(--bordeaux); }
+    .video-section { background: linear-gradient(rgba(74, 21, 32, 0.85), rgba(74, 21, 32, 0.85)), url("img/gallery3.png") center / cover no-repeat; background-color: var(--bordeaux); }
+    .carousel-item img { height: 480px; object-fit: cover; }
+    .rest-img { height: 200px; object-fit: cover; }
+    section { scroll-margin-top: 70px; }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-bordeaux sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#home">
+      <span class="badge rounded-pill bg-warning text-dark me-2">SN</span>Sint-Nicolaasbasiliek
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Відкрити меню">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#home">Головна</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Про нас</a>
+          <ul class="dropdown-menu" aria-labelledby="aboutMenu">
+            <li><a class="dropdown-item" href="#about">Про базиліку</a></li>
+            <li><a class="dropdown-item" href="#gallery">Галерея</a></li>
+            <li><a class="dropdown-item" href="#video">Відео</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#author">Про автора</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#restaurants">Ресторани</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacts">Контакти</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero d-flex align-items-center text-white" id="home">
+  <div class="container py-5">
+    <p class="text-gold text-uppercase fw-semibold mb-2">Амстердам · Нідерланди</p>
+    <h1 class="display-3 fw-bold">Базиліка Святого Миколая</h1>
+    <p class="lead col-lg-7">Неоренесансно-необарокова базиліка навпроти Центрального вокзалу — серце католицького Амстердама.</p>
+    <a class="btn btn-gold btn-lg me-2" href="#about">Про базиліку</a>
+    <a class="btn btn-light btn-lg" href="#restaurants">Де поїсти поруч</a>
+  </div>
+</header>
+
+<section class="bg-beige py-5" id="about">
+  <div class="container">
+    <div class="row align-items-center gy-4 gx-lg-5">
+      <div class="col-lg-6">
+        <img src="img/about.png" class="img-fluid rounded-4 shadow" alt="Інтер’єр базиліки Святого Миколая" title="Інтер’єр базиліки" width="529" height="408">
+      </div>
+      <div class="col-lg-6">
+        <h2 class="fw-bold" style="color: var(--bordeaux);">Про базиліку</h2>
+        <p>Базиліка Святого Миколая (Sint-Nicolaasbasiliek) — головна католицька церква історичного центру Амстердама, за кілька хвилин пішки від Центрального вокзалу. Храм збудовано у 1884–1887 роках за проєктом Адріанюса Бляйса в поєднанні неоренесансу та необароко.</p>
+        <p>Святий Миколай — покровитель церкви й самого міста. З 2012 року храм має титул малої базиліки.</p>
+        <a class="btn btn-dark" href="#gallery">Дивитися галерею</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-bordeaux text-white py-5" id="gallery">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Галерея</h2>
+    <div id="gallerySlider" class="carousel slide mx-auto" style="max-width: 960px;" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#gallerySlider" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Слайд 1"></button>
+        <button type="button" data-bs-target="#gallerySlider" data-bs-slide-to="1" aria-label="Слайд 2"></button>
+        <button type="button" data-bs-target="#gallerySlider" data-bs-slide-to="2" aria-label="Слайд 3"></button>
+      </div>
+      <div class="carousel-inner rounded-4">
+        <div class="carousel-item active">
+          <img src="img/gallery1.png" class="d-block w-100" alt="Фасад базиліки" title="Фасад базиліки" width="948" height="368">
+          <div class="carousel-caption d-none d-md-block"><h5>Фасад із двома вежами</h5></div>
+        </div>
+        <div class="carousel-item">
+          <img src="img/gallery2.png" class="d-block w-100" alt="Фреска зі святим Миколаєм" title="Фреска зі святим Миколаєм" width="948" height="368">
+          <div class="carousel-caption d-none d-md-block"><h5>Святий Миколай на фресці</h5></div>
+        </div>
+        <div class="carousel-item">
+          <img src="img/gallery3.png" class="d-block w-100" alt="Базиліка ввечері над каналом" title="Базиліка ввечері" width="948" height="368">
+          <div class="carousel-caption d-none d-md-block"><h5>Базиліка ввечері</h5></div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#gallerySlider" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Попередній</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#gallerySlider" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Наступний</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="video-section text-white py-5" id="video">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Відео про базиліку та Амстердам</h2>
+    <div class="ratio ratio-16x9 mx-auto rounded-4 overflow-hidden shadow" style="max-width: 900px;">
+      <video controls preload="none" poster="img/poster.png">
+        <source src="media/video1.mp4" type="video/mp4">
+        Ваш браузер не підтримує відео.
+      </video>
+    </div>
+  </div>
+</section>
+
+<section class="bg-beige py-5" id="restaurants">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4" style="color: var(--bordeaux);">Ресторани Амстердама</h2>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm">
+          <img src="https://th.bing.com/th?id=OLC.5rI3%2br%2fQhFX%2beQ480x360&amp;w=334&amp;h=200&amp;c=8&amp;rs=1&amp;qlt=90&amp;o=6&amp;cdv=1&amp;dpr=1.1&amp;pid=Local" class="card-img-top rest-img" alt="Ресторан Moeders" title="Ресторан Moeders">
+          <div class="card-body">
+            <h5 class="card-title">Moeders</h5>
+            <p class="card-text">Ресторан голландської домашньої кухні, де стіни прикрашені фотографіями матерів гостей. Тут подають класичні страви: стамппот, тушкована яловичина, рагу.</p>
+          </div>
+          <div class="card-footer bg-white border-0"><a class="btn btn-gold" href="https://www.moeders.com" target="_blank" rel="noopener">Сайт ресторану</a></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm">
+          <img src="https://th.bing.com/th/id/OLC.Zo02cSFBZaaEVg480x360?w=323&amp;h=200&amp;c=8&amp;rs=1&amp;qlt=90&amp;o=6&amp;cdv=1&amp;dpr=1.1&amp;pid=Local" class="card-img-top rest-img" alt="Ресторан Hap Hmm" title="Ресторан Hap Hmm">
+          <div class="card-body">
+            <h5 class="card-title">Hap Hmm</h5>
+            <p class="card-text">Невеликий ресторан «як вдома» з порційними традиційними голландськими обідами: м’ясо, картопля і овочі за доступними цінами.</p>
+          </div>
+          <div class="card-footer bg-white border-0"><a class="btn btn-gold" href="https://www.hap-hmm.nl" target="_blank" rel="noopener">Сайт ресторану</a></div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm">
+          <img src="https://th.bing.com/th/id/OLC.iiLAmrYrEnvCHQ480x360?w=334&amp;h=200&amp;c=8&amp;rs=1&amp;qlt=90&amp;o=6&amp;cdv=1&amp;dpr=1.1&amp;pid=Local" class="card-img-top rest-img" alt="Кафе Café de Jaren" title="Кафе Café de Jaren">
+          <div class="card-body">
+            <h5 class="card-title">Café de Jaren</h5>
+            <p class="card-text">Простора кафе-їдальня з терасою біля каналу, де можна скуштувати сезонні страви, супи, салати та місцеві десерти.</p>
+          </div>
+          <div class="card-footer bg-white border-0"><a class="btn btn-gold" href="https://www.cafedejaren.nl" target="_blank" rel="noopener">Сайт ресторану</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-bordeaux text-white py-5" id="author">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Про автора проєкту</h2>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="card text-dark border-0 shadow">
+          <div class="card-body p-4">
+            <div class="d-flex align-items-center mb-3">
+              <span class="badge rounded-circle bg-warning text-dark fs-4 me-3 d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">ЗМ</span>
+              <div>
+                <h5 class="card-title mb-0">Захаревич Михайло</h5>
+                <p class="text-muted mb-0">студент групи К-329</p>
+              </div>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Лабораторна робота №2: створення сайту на основі фреймворку Bootstrap</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-dark text-white py-5" id="contacts">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <h2 class="h3 fw-bold">Контакти</h2>
+        <p class="mb-1">Prins Hendrikkade 73, 1012 AD Amsterdam, Нідерланди</p>
+        <p class="mb-1">2–4 хвилини пішки від Amsterdam Centraal</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <a class="btn btn-gold" href="#home">Нагору</a>
+        <p class="text-gold small mt-3 mb-0">Лабораторна робота № 2 · Захаревич М.В., група К-329</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
